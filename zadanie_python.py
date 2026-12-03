@@ -34,12 +34,12 @@ class DailyIntake:
 
 
 def main():
-    # 1. Tworzenie produktów (obiekty FoodItem)
+    # Produkty
     oats = FoodItem("Płatki owsiane", 300)
     banana = FoodItem("Banan", 105)
     chicken = FoodItem("Kurczak z ryżem", 650)
 
-    # 2. Tworzenie posiłków i dodawanie produktów (obiekty Meal)
+    # Posiłki
     breakfast = Meal("Śniadanie")
     breakfast.add_food(oats)
     breakfast.add_food(banana)
@@ -47,7 +47,7 @@ def main():
     lunch = Meal("Obiad")
     lunch.add_food(chicken)
 
-    # 3. Dzienny bilans i liczenie kalorii (obiekt DailyIntake)
+    # Bilans dzienny
     today = DailyIntake()
     today.add_meal(breakfast)
     today.add_meal(lunch)
